@@ -1,0 +1,11 @@
+{
+  "discovered_count": 24,
+  "submitted_count": 24,
+  "published_public_count": 1,
+  "triage_private_count": 23,
+  "private_train_rows": 108,
+  "private_dpo_rows": 108,
+  "public_eval_rows": 80,
+  "public_real_ghsa_code_rows": 0,
+  "eval_sha256": "787d14258c6be985617f27563a8694cceff66c94428890119ee3f8ff160746e3"
+}

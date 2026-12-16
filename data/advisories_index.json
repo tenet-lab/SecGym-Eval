@@ -1,0 +1,17 @@
+[
+  {
+    "ghsa_id": "GHSA-r6vv-4vqv-8m75",
+    "advisory_id": "GHSA-r6vv-4vqv-8m75",
+    "platform": "ghsa",
+    "html_url": "https://github.com/oaslananka/kicad-mcp-pro/security/advisories/GHSA-r6vv-4vqv-8m75",
+    "repo": "oaslananka/kicad-mcp-pro",
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "medium",
+    "summary": "CWE-22: Out-of-workspace path traversal via Sheetfile in sch_import_sheet_pins and find_instance_path",
+    "spdx_license": "UNKNOWN",
+    "stars": 0,
+    "code_included_in_eval": false
+  }
+]

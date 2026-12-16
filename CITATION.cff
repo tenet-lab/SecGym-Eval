@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use SecGym-Eval in your research, please cite it using the metadata below."
+title: "SecGym-Eval: Deterministic White-Box Patching and Paired-SAFE Abstention Benchmark"
+type: dataset
+license: Apache-2.0
+authors:
+  - family-names: "Isachenko"
+    given-names: "Andrey"
+    orcid: "https://orcid.org/0009-0008-0461-4954"
+doi: "10.5281/zenodo.24945467"
+url: "https://huggingface.co/datasets/tenet-lab/SecGym-Eval"
+repository-code: "https://github.com/mrAndreyIsachenko/tenet-lab"
+repository-artifact: "https://github.com/tenet-lab/SecGym-Eval"
+keywords:
+  - appsec
+  - benchmark
+  - rlvr
+  - vulnerability-remediation
+  - llm-evaluation
