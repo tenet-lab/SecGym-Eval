@@ -17,3 +17,16 @@ keywords:
   - rlvr
   - vulnerability-remediation
   - llm-evaluation
+  - multi-language-sandbox
+references:
+  - type: dataset
+    title: "Stratified-72: Closed-Loop In-Repo Vulnerability Localization, Cross-Family Arbitration, and Paired-Control Exploit Verification Across Six Ecosystems"
+    authors:
+      - family-names: "Isachenko"
+        given-names: "Andrey"
+        orcid: "https://orcid.org/0009-0008-0461-4954"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25465508"
+    url: "https://zenodo.org/records/25465508"
+    notes: "Concept DOI: 10.5281/zenodo.25465507"

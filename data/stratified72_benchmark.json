@@ -1,0 +1,1493 @@
+{
+  "benchmark": "Stratified-72",
+  "version": "1.0.0",
+  "release_date": "2026-12-20",
+  "license": "CC-BY-4.0",
+  "total_episodes": 72,
+  "unique_repositories": 60,
+  "languages": [
+    "TypeScript",
+    "Go",
+    "Python",
+    "Rust",
+    "C#",
+    "Solidity"
+  ],
+  "splits": {
+    "DEV": 36,
+    "HELDOUT": 36
+  },
+  "tiers_per_language_split": {
+    "core": 4,
+    "extended": 2
+  },
+  "episodes": [
+    {
+      "ghsa_id": "GHSA-965c-763c-88jm",
+      "cve_id": "CVE-2026-114607",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "better-auth/better-auth",
+      "stars": 31137,
+      "spdx": "MIT",
+      "published_at": "2026-10-27T15:32:05Z",
+      "parent_sha": "69defbcabae430ca48e4ff1088c52a051566905e",
+      "fix_sha": "ac54bfd67821a7607533af2059858b12bc54e26a",
+      "code_files": [
+        "packages/better-auth/src/crypto/purpose.ts",
+        "packages/better-auth/src/plugins/magic-link/index.ts",
+        "packages/better-auth/src/plugins/oauth-proxy/index.ts",
+        "packages/better-auth/src/state.ts"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-p4f5-76q4-ffq7",
+      "cve_id": "CVE-2026-140097",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "vitejs/vite",
+      "stars": 84568,
+      "spdx": "MIT",
+      "published_at": "2026-12-16T17:26:37Z",
+      "parent_sha": "83ab40b53969349d5c4ed259313fff367bb86827",
+      "fix_sha": "4b4291018a34d1591a6a18ab5c406d5b6a7a4ea1",
+      "code_files": [
+        "packages/vite/src/node/optimizer/esbuildDepPlugin.ts",
+        "packages/vite/src/node/plugins/resolve.ts"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-c4hm-4h84-2cf3",
+      "cve_id": "CVE-2026-59726",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "ruvnet/ruflo",
+      "stars": 84782,
+      "spdx": "MIT",
+      "published_at": "2026-11-24T21:01:10Z",
+      "parent_sha": "4e18ad84c6c61be7ef43f62e371f8303a0f7517d",
+      "fix_sha": "d00a0a40cd8bdbca877ac7f675f416bdc69accd1",
+      "code_files": [
+        "v3/@claude-flow/plugin-agent-federation/src/bin.ts"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-833v-v58w-294h",
+      "cve_id": "CVE-2026-76807",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "todoist/todoist-mcp",
+      "stars": 569,
+      "spdx": "MIT",
+      "published_at": "2026-11-19T20:38:35Z",
+      "parent_sha": "13757657a91e7f3e9ae8a2cb5428c77b6b1c04e2",
+      "fix_sha": "245bf29cf5dbd8272e2aa896ad38557f91f8a16a",
+      "code_files": [
+        "src/http-app.ts",
+        "src/main-http.ts",
+        "src/middleware/require-trusted-host.ts",
+        "src/utils/host.ts"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-mchm-gjx6-7h55",
+      "cve_id": "CVE-2026-114139",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "getsentry/sentry-javascript",
+      "stars": 8811,
+      "spdx": "NOASSERTION",
+      "published_at": "2026-10-22T15:55:07Z",
+      "parent_sha": "ee796df411985d5270e62cebf7128e54f2af78ec",
+      "fix_sha": "878b685c85dc12045e47e1932c96f5381d7ac532",
+      "code_files": [
+        "packages/nextjs/src/common/utils/tunnelPathnameMatch.ts",
+        "packages/nextjs/src/common/wrapMiddlewareWithSentry.ts"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-2f48-3555-fpx6",
+      "cve_id": "CVE-2026-110644",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "ChetanXpro/nodejs-whisper",
+      "stars": 214,
+      "spdx": "MIT",
+      "published_at": "2026-10-14T15:32:28Z",
+      "parent_sha": "f9a2ebbf8de8ad2a0e0de311d752d39401ec4cc2",
+      "fix_sha": "d93780c9164be5f7e0b2f4094005378923659ce5",
+      "code_files": [
+        "src/utils.ts"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-qmhq-mh7j-xr7c",
+      "cve_id": "CVE-2026-126837",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "mongodb/node-mongodb-native",
+      "stars": 10177,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-12-08T23:20:41Z",
+      "parent_sha": "b7eb8fd14e2c0de44f8c87aa789d363e03ead651",
+      "fix_sha": "19e2d3b83768d78754de6332345303c95b9f67eb",
+      "code_files": [
+        "src/connection_string.ts",
+        "src/mongo_client.ts",
+        "src/sdam/srv_polling.ts",
+        "src/sdam/topology.ts",
+        "src/utils.ts"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-mc8w-wjhw-45x5",
+      "cve_id": "CVE-2026-114516",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "ether/etherpad",
+      "stars": 18672,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-20T00:23:45Z",
+      "parent_sha": "f8686dda1043b4003efe0d06afce2aea68d814aa",
+      "fix_sha": "9c8d16d50e2fdfd9693ab35c43280410cb4db2fc",
+      "code_files": [
+        "src/node/utils/Minify.ts"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-xggf-m53x-jc3f",
+      "cve_id": "CVE-2026-95860",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "node-opcua/node-opcua",
+      "stars": 1684,
+      "spdx": "MIT",
+      "published_at": "2026-11-10T15:56:52Z",
+      "parent_sha": "c2e0dfe852d0a75eb69494ce59df942dc82514d4",
+      "fix_sha": "0261e873900800983c622e01120f484dc6063698",
+      "code_files": [
+        "packages/node-opcua-address-space/source/session_context.ts",
+        "packages/node-opcua-server/source/server_engine.ts"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-4xm8-rg9h-jhq2",
+      "cve_id": "CVE-2026-123807",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "SignalK/signalk-server",
+      "stars": 455,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-10-30T22:57:22Z",
+      "parent_sha": "535104f655304c697d535252da397948e5101dc6",
+      "fix_sha": "83689f040d7e90280dddc643f44f3e4ce348fbb1",
+      "code_files": [
+        "packages/resources-provider-plugin/src/filestorage.ts",
+        "packages/resources-provider-plugin/src/index.ts",
+        "src/api/resources/index.ts",
+        "src/api/resources/validate.ts"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-qx66-fv34-fjm8",
+      "cve_id": "CVE-2026-102989",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "TanStack/router",
+      "stars": 15474,
+      "spdx": "MIT",
+      "published_at": "2026-10-15T20:22:20Z",
+      "parent_sha": "614bc27034c8ec98747bf305ed41d4a619640949",
+      "fix_sha": "d521abd71c69f1ff010bb3def4d417cb5fa058cb",
+      "code_files": [
+        "packages/router-core/src/ssr/handlerCallback.ts",
+        "packages/start-client-core/src/createServerFn.ts",
+        "packages/start-server-core/src/request-response.ts",
+        "packages/start-server-core/src/serializer/ServerFunctionSerializationAdapter.ts",
+        "packages/start-server-core/src/server-functions-handler.ts"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-x34j-47hf-4xg7",
+      "cve_id": "CVE-2026-108261",
+      "severity": "CRITICAL",
+      "language": "TypeScript",
+      "ecosystem": "npm",
+      "repo": "tinacms/tinacms",
+      "stars": 13907,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-10-09T20:56:48Z",
+      "parent_sha": "5295e077f0d279c35686a0e481a15e33a4877e3b",
+      "fix_sha": "b57dbf4b56201aef15cd92caa49fd12ab96bbecf",
+      "code_files": [
+        "packages/@tinacms/app/src/lib/graphql-reducer.ts",
+        "packages/@tinacms/app/src/lib/preview-origin.ts",
+        "packages/tinacms/src/admin/index.tsx",
+        "packages/tinacms/src/admin/preview-url.ts",
+        "packages/tinacms/src/toolkit/hooks/use-field-reference.ts"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-xx8h-gw9m-m95p",
+      "cve_id": "CVE-2026-77624",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "akuity/kargo",
+      "stars": 3862,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-12-11T00:25:37Z",
+      "parent_sha": "5ab7c4216a4151f55ea8ef9ff3b9f884dd322578",
+      "fix_sha": "07183012e350cf8c3921574c26aeda8e6dd944ec",
+      "code_files": [
+        "pkg/server/common.go",
+        "pkg/server/create_resource_v1alpha1.go",
+        "pkg/server/rbac/generic_escalation.go",
+        "pkg/server/update_resource_v1alpha1.go"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-h9jm-vfr6-ppcp",
+      "cve_id": "CVE-2026-64854",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "versity/versitygw",
+      "stars": 3252,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-12-07T22:48:48Z",
+      "parent_sha": "7416c53ba6c9cac5fc60b5f1047cc38b03d7dbe0",
+      "fix_sha": "9ac52cd5c7fe210db5d2323f7cff65d3c76c9f6e",
+      "code_files": [
+        "auth/iam_ldap.go"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-4hrh-34w3-5ww8",
+      "cve_id": "CVE-2026-104099",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "fabiolb/fabio",
+      "stars": 7345,
+      "spdx": "MIT",
+      "published_at": "2026-11-20T14:51:25Z",
+      "parent_sha": "e23df7bc202f4b4b06deb4130954514c9bbe0c17",
+      "fix_sha": "f00ce1a446a4b7a3bccbefbb7bfe4a5e0e3fd817",
+      "code_files": [
+        "proxy/http_proxy.go"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-rh46-vc3j-w2w3",
+      "cve_id": "CVE-2026-104088",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "openbao/openbao",
+      "stars": 9736,
+      "spdx": "MPL-2.0",
+      "published_at": "2026-12-07T20:15:04Z",
+      "parent_sha": "a44815f6ab4f36473aef7c5db62883354f8a11c9",
+      "fix_sha": "1dd5a82ae1964bb95efc7e22d532d8516d639187",
+      "code_files": [
+        "helper/testhelpers/logical/testing.go",
+        "sdk/logical/request.go",
+        "vault/request_handling.go",
+        "vault/rollback.go"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-vxjw-gv4f-vq58",
+      "cve_id": "CVE-2026-65840",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "getfider/fider",
+      "stars": 4691,
+      "spdx": "AGPL-3.0",
+      "published_at": "2026-12-03T17:24:13Z",
+      "parent_sha": "279e9a901041c90b4df9fdee88cc4f38dc60fa7b",
+      "fix_sha": "ce4f44bb1055d7f6e4a948613c1cfcd5d53126c8",
+      "code_files": [
+        "app/services/sqlstore/postgres/tenant.go"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-7c2r-jhm9-43vf",
+      "cve_id": "CVE-2026-135388",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "pion/dtls",
+      "stars": 723,
+      "spdx": "MIT",
+      "published_at": "2026-11-30T21:51:12Z",
+      "parent_sha": "fc93d75baef53bcb65e008135dd66afe0d28acdf",
+      "fix_sha": "87aff19290780eb4b2db31d1402faf8f425a8ff1",
+      "code_files": [
+        "internal/handshakecrypto/crypto.go"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-5q7h-w9jf-cx97",
+      "cve_id": "CVE-2026-105769",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "chainguard-forks/kaniko",
+      "stars": 1006,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-05T17:48:54Z",
+      "parent_sha": "605f716cb5cecefb38e72d6c037c2b30197dd0de",
+      "fix_sha": "08de01fe7fffaeb6bc030efa9eae723ea2dd4405",
+      "code_files": [
+        "pkg/creds/creds.go",
+        "tools/tools.go"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-45f2-5q3r-xgg6",
+      "cve_id": "CVE-2026-110796",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "zitadel/zitadel",
+      "stars": 15868,
+      "spdx": "AGPL-3.0",
+      "published_at": "2026-12-09T19:50:49Z",
+      "parent_sha": "ffd9b39bdbf6df06cd3762f3bb8bb7c5e7874bc5",
+      "fix_sha": "6fa5c0e662756d34b933a4eedc4a1ab8da72e596",
+      "code_files": [
+        "internal/api/ui/login/passwordless_prompt_handler.go",
+        "internal/api/ui/login/passwordless_registration_handler.go",
+        "internal/api/ui/login/renderer.go",
+        "internal/api/ui/login/router.go",
+        "internal/auth/repository/auth_request.go",
+        "internal/auth/repository/eventsourcing/eventstore/auth_request.go"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-738m-7888-jfv8",
+      "cve_id": "CVE-2026-110801",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "zitadel/zitadel",
+      "stars": 15868,
+      "spdx": "AGPL-3.0",
+      "published_at": "2026-12-09T19:50:36Z",
+      "parent_sha": "35122e43974d542297018c57cc0fffb9db8a64ac",
+      "fix_sha": "917ade35af9c51e4b57ca8e57488ae95928182ad",
+      "code_files": [
+        "internal/api/ui/login/external_provider_handler.go"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-vm84-8c4p-64hx",
+      "cve_id": "CVE-2026-68548",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "xyproto/algernon",
+      "stars": 3031,
+      "spdx": "BSD-3-Clause",
+      "published_at": "2026-12-04T21:14:58Z",
+      "parent_sha": "9fc3f99421e82e6dc1a293312876a98b7bfb4cef",
+      "fix_sha": "a94f4e37831073fe9872e6f4510d5ac16f4aa7da",
+      "code_files": [
+        "vendor/github.com/xyproto/permissionbolt/v2/permissionbolt.go",
+        "vendor/github.com/xyproto/permissions/permissions.go",
+        "vendor/github.com/xyproto/permissionsql/v2/permissionsql.go",
+        "vendor/github.com/xyproto/permissionsqlite_noc/permissionsqlite.go",
+        "vendor/github.com/xyproto/permissionsqlite_noc/userstate.go"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-hhpj-h56m-9f2p",
+      "cve_id": "CVE-2026-135389",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "pion/dtls",
+      "stars": 723,
+      "spdx": "MIT",
+      "published_at": "2026-12-03T01:50:44Z",
+      "parent_sha": "37de8de5c79bbd36b5872758e119ff704395e555",
+      "fix_sha": "410ac0ef28df49757d3a695c10dda75137e1dbf2",
+      "code_files": [
+        "internal/flight/flight12/flight4handler.go"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-vx8c-f5hh-c8pf",
+      "cve_id": "CVE-2026-137182",
+      "severity": "CRITICAL",
+      "language": "Go",
+      "ecosystem": "go",
+      "repo": "tinyauthapp/tinyauth",
+      "stars": 8623,
+      "spdx": "AGPL-3.0",
+      "published_at": "2026-11-30T18:03:20Z",
+      "parent_sha": "be48d712ee4ccbc01cf9b8f2b8d1ee518eba524f",
+      "fix_sha": "847d8325c70b64775fdeaf61343c75fdac855009",
+      "code_files": [
+        "internal/controller/oauth_controller.go",
+        "internal/controller/proxy_controller.go",
+        "internal/model/config.go",
+        "internal/service/access_controls_service.go",
+        "internal/utils/app_utils.go",
+        "pkg/validators/domain_validator.go"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-f8rf-rcrx-h6r9",
+      "cve_id": "CVE-2026-137189",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "datalayer/jupyter-mcp-server",
+      "stars": 1348,
+      "spdx": "BSD-3-Clause",
+      "published_at": "2026-11-30T20:39:44Z",
+      "parent_sha": "2b184b18209bf856e53fa681111853e6e076496c",
+      "fix_sha": "5db55d551f929a19b2acb6248385fc87383b419b",
+      "code_files": [
+        "jupyter_mcp_server/server.py"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-62m9-f875-rqw6",
+      "cve_id": "CVE-2026-102894",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "gpustack/gpustack",
+      "stars": 6250,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-10T15:57:15Z",
+      "parent_sha": "252c7042fddf0adda098e12890544c2f67f751a9",
+      "fix_sha": "705edbe1b5feec63959306daecd640e1c70eced2",
+      "code_files": [
+        "gpustack/routes/auth.py"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-9x8x-crjq-g64h",
+      "cve_id": "CVE-2026-77359",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "datalayer/jupyter-mcp-server",
+      "stars": 1349,
+      "spdx": "BSD-3-Clause",
+      "published_at": "2026-11-20T00:12:51Z",
+      "parent_sha": "27b91e551d8bbca2da32c334f9f13267290ff815",
+      "fix_sha": "c2e98fca2df1bbd608451ec416aaa38a4d246fc5",
+      "code_files": [
+        "jupyter_mcp_server/CLI.py",
+        "jupyter_mcp_server/server.py"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-x8q7-6c7m-52gw",
+      "cve_id": "CVE-2026-128138",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "nltk/nltk",
+      "stars": 14783,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-19T23:55:54Z",
+      "parent_sha": "d11057e90af7de30a8df695cf9ae4860a3d231a5",
+      "fix_sha": "b36212795a522d2b7b176cf0e0d9d8da489ba6e6",
+      "code_files": [
+        "nltk/internals.py"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-x585-4vv8-2mh2",
+      "cve_id": "CVE-2026-100397",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "rucio/rucio",
+      "stars": 328,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-13T01:09:54Z",
+      "parent_sha": "b9dc1c2d513034fdc63233bcf5c87ece165e5368",
+      "fix_sha": "4d4a58571ba853f3a55aef16ad9eb0944fce7483",
+      "code_files": [
+        "lib/rucio/core/authentication.py"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-6jp4-8v48-cc5v",
+      "cve_id": "CVE-2026-117601",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "spesmilo/electrum",
+      "stars": 8727,
+      "spdx": "MIT",
+      "published_at": "2026-10-28T21:23:44Z",
+      "parent_sha": "e8c79fa662123217ac5eba6fa7d62fa53f46b563",
+      "fix_sha": "90fe30822561e515a9d2d6e5a352cc07780999eb",
+      "code_files": [
+        "electrum/address_synchronizer.py",
+        "electrum/plugins/watchtower/watchtower.py",
+        "electrum/synchronizer.py",
+        "electrum/util.py",
+        "electrum/wallet.py"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-c7wh-8726-4mmj",
+      "cve_id": "CVE-2026-132092",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "django/django",
+      "stars": 90201,
+      "spdx": "BSD-3-Clause",
+      "published_at": "2026-12-02T15:32:18Z",
+      "parent_sha": "c2ccd78ec0a9fe6fe897815db941e09a845a6e91",
+      "fix_sha": "1eb6104c5805d55fca4cd6cf9c715521934d45fc",
+      "code_files": [
+        "django/db/models/lookups.py"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-qc22-rmgc-vg94",
+      "cve_id": "CVE-2026-133968",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "Project-MONAI/MONAILabel",
+      "stars": 926,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-12-16T21:47:55Z",
+      "parent_sha": "0b1ee413df5a7e7ba40c46cd8860fb95e02ad25f",
+      "fix_sha": "113527bf638585ee5de6a1839b985829331ea272",
+      "code_files": [
+        "monailabel/datastore/local.py",
+        "monailabel/endpoints/datastore.py",
+        "monailabel/main.py",
+        "monailabel/transform/writer.py"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-p34x-fmph-9fjx",
+      "cve_id": "CVE-2026-77312",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "flytohub/flyto-core",
+      "stars": 484,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-20T00:09:02Z",
+      "parent_sha": "ae2b38eb0df215fa9239662d4a696810c0027354",
+      "fix_sha": "bbb6f1cfec22fee1ea0e6ecf1129d7103c85e09f",
+      "code_files": [
+        "src/cli/recipe.py",
+        "src/core/modules/atomic/browser/record.py",
+        "src/core/modules/atomic/data/csv_write.py",
+        "src/core/modules/atomic/data/json_to_csv.py",
+        "src/core/modules/atomic/file/copy.py",
+        "src/core/modules/atomic/file/move.py",
+        "src/core/modules/atomic/http/paginate.py",
+        "src/core/modules/atomic/meta/update_docs.py",
+        "src/core/modules/atomic/verify/annotate.py",
+        "src/core/modules/atomic/verify/ruleset.py"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-gfv3-m769-5xm3",
+      "cve_id": "CVE-2026-53998",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "Arize-ai/phoenix",
+      "stars": 12737,
+      "spdx": "NOASSERTION",
+      "published_at": "2026-11-17T20:02:29Z",
+      "parent_sha": "30ccbe6b38cc83719038bf30041335f29bae45e9",
+      "fix_sha": "e7224a685589f2ffae1fefcc68ff210bd6ad28b8",
+      "code_files": [
+        "src/phoenix/utilities/template_formatters.py"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-gj9m-f8ph-pmhr",
+      "cve_id": "CVE-2026-102895",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "gpustack/gpustack",
+      "stars": 6259,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-11-09T22:15:27Z",
+      "parent_sha": "aff1b0d15153349d730ffab46969a26ee2317259",
+      "fix_sha": "53f42a6a553542974396d16a4ff6b12bcbedb48d",
+      "code_files": [
+        "gpustack/api/auth.py",
+        "gpustack/cmd/start.py",
+        "gpustack/config/config.py"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-26p8-2jq9-3vq9",
+      "cve_id": "CVE-2026-116692",
+      "severity": "CRITICAL",
+      "language": "Python",
+      "ecosystem": "pip",
+      "repo": "mlflow/mlflow",
+      "stars": 29302,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-10-27T21:26:32Z",
+      "parent_sha": "395db9deef3d7487511eed8df85f77aedd799de1",
+      "fix_sha": "a732443e695c3c677680c54320efc394c81654ab",
+      "code_files": [
+        "mlflow/genai/scorers/base.py",
+        "mlflow/genai/scorers/scorer_utils.py"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-vp5q-ff62-jwqv",
+      "cve_id": "CVE-2026-116794",
+      "severity": "HIGH",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "Eugeny/russh",
+      "stars": 1986,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-10-30T22:59:08Z",
+      "parent_sha": "71099170756875f405d04dfc385c367c8a976cb4",
+      "fix_sha": "3e04597dc54e36bfc85c21996f7d8d9d224e9826",
+      "code_files": [
+        "russh/src/auth.rs",
+        "russh/src/client/mod.rs",
+        "russh/src/keys/agent/server.rs",
+        "russh/src/server/mod.rs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-mghf-wjfp-p5xm",
+      "cve_id": "CVE-2026-115893",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "bytecodealliance/wasmtime",
+      "stars": 19017,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-10-28T21:14:14Z",
+      "parent_sha": "5db2f0b01f92782d481521c1b7776a1fb5d8ddee",
+      "fix_sha": "e61df1b454be9313d61a5f8de07722a421139bbe",
+      "code_files": [
+        "cranelift/codegen/src/isa/aarch64/inst/emit.rs",
+        "cranelift/codegen/src/isa/aarch64/inst/mod.rs",
+        "cranelift/codegen/src/isa/aarch64/lower/isle.rs",
+        "crates/cranelift/src/lib.rs",
+        "crates/cranelift/src/translate/code_translator.rs",
+        "winch/codegen/src/codegen/error.rs",
+        "winch/codegen/src/codegen/mod.rs",
+        "winch/codegen/src/isa/aarch64/asm.rs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-897f-g5gm-fmxm",
+      "cve_id": "CVE-2026-115889",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "bytecodealliance/wasmtime",
+      "stars": 19017,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-10-23T22:02:20Z",
+      "parent_sha": "c8764ed068b6c96c47cf694e0707c202e6861eec",
+      "fix_sha": "ba8f7d70caa1825b7f64fa75cd9d03f4a438dae0",
+      "code_files": [
+        "cranelift/codegen/src/ir/dfg.rs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-4pj9-g833-qx53",
+      "cve_id": "CVE-2026-46428",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "lettre/lettre",
+      "stars": 2289,
+      "spdx": "MIT",
+      "published_at": "2026-07-28T14:29:10Z",
+      "parent_sha": "f62f304f22d32e61403c7457a4aa90c2c99f3f2f",
+      "fix_sha": "f5efffc88360dbdbfcef80f465e42d5bce68ca35",
+      "code_files": [
+        "src/transport/smtp/client/async_net.rs",
+        "src/transport/smtp/client/net.rs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-5wp8-q9mx-8jx8",
+      "cve_id": "",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "qhkm/zeptoclaw",
+      "stars": 657,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-03-05T00:38:14Z",
+      "parent_sha": "fda2f10c3ee4df20ec58bb6b112baa6cbda318bf",
+      "fix_sha": "68916c3e4f3af107f11940b27854fc7ef517058b",
+      "code_files": [
+        "src/security/shell.rs",
+        "src/tools/android/actions.rs"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-jqq4-c7wq-36h7",
+      "cve_id": "CVE-2025-61588",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "risc0/risc0",
+      "stars": 2229,
+      "spdx": "Apache-2.0",
+      "published_at": "2025-10-01T21:04:59Z",
+      "parent_sha": "040353b1986d6fd30f29d5e9adda58dac4a8265b",
+      "fix_sha": "3f00e1fa0159599c1601e788021f2169d1f0a4dc",
+      "code_files": [
+        "risc0/build/src/docker.rs",
+        "risc0/zkos/v1compat/src/main.rs",
+        "risc0/zkvm/platform/src/syscall.rs",
+        "risc0/zkvm/src/guest/env/mod.rs",
+        "risc0/zkvm/src/host/server/exec/profiler.rs",
+        "risc0/zkvm/src/host/server/exec/tests.rs"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-pfwx-xjp4-qxcj",
+      "cve_id": "CVE-2026-69157",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "ontola/atomic-server",
+      "stars": 1656,
+      "spdx": "NOASSERTION",
+      "published_at": "2026-11-18T20:42:33Z",
+      "parent_sha": "2d4535fcd84761288027616505cc61abdf05bc50",
+      "fix_sha": "98517d8921c78bd9b728a2459378c184ebf8a969",
+      "code_files": [
+        "server/src/plugins/invite.rs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-m665-v7pm-7grj",
+      "cve_id": "CVE-2026-115905",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "zip-rs/zip2",
+      "stars": 396,
+      "spdx": "MIT",
+      "published_at": "2026-10-28T21:09:50Z",
+      "parent_sha": "0b5112886173004dcf22377f5ffa258852ad221f",
+      "fix_sha": "8068ab480ccf8daa7411424e365fcdbe6d09443e",
+      "code_files": [
+        "src/extra_fields/aex_encryption.rs",
+        "src/extra_fields/extra_field.rs",
+        "src/extra_fields/zipinfo_utf8.rs",
+        "src/read/mod.rs",
+        "src/read/stream.rs",
+        "src/read/zip_archive.rs",
+        "src/types.rs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-6v2g-fpxh-pmmh",
+      "cve_id": "CVE-2026-75856",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "Hmbown/CodeWhale",
+      "stars": 41289,
+      "spdx": "MIT",
+      "published_at": "2026-09-04T18:05:12Z",
+      "parent_sha": "3dfd7e8efde4847e98e66e66a2181e06fdbd03e0",
+      "fix_sha": "26de44a8bd5051f8f944ea60b2c37ae1d2b7d25e",
+      "code_files": [
+        "crates/tui/src/tools/fetch_url.rs",
+        "crates/tui/src/tools/js_execution.rs",
+        "crates/tui/src/vision/tools.rs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-g6ww-w5j2-r7x3",
+      "cve_id": "CVE-2026-46695",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "boxlite-ai/boxlite",
+      "stars": 2773,
+      "spdx": "Apache-2.0",
+      "published_at": "2026-05-21T21:52:51Z",
+      "parent_sha": "8a3e2e7d75bbc2e539d8f47e1463cb833a7fbb28",
+      "fix_sha": "2c26968ec523d171b5496d74da434199e8b1fb1b",
+      "code_files": [
+        "src/boxlite/src/vmm/krun/constants.rs",
+        "src/boxlite/src/vmm/krun/context.rs",
+        "src/boxlite/src/vmm/krun/engine.rs",
+        "src/deps/libkrun-sys/build.rs",
+        "src/deps/libkrun-sys/src/lib.rs",
+        "src/guest/src/container/capabilities.rs",
+        "src/guest/src/container/spec.rs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-5w5r-mf82-595p",
+      "cve_id": "",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "capnproto/capnproto-rust",
+      "stars": 2528,
+      "spdx": "MIT",
+      "published_at": "2026-01-28T16:06:09Z",
+      "parent_sha": "240dba17704fd20d058281aff660bc79b89cb3bb",
+      "fix_sha": "7b981f4c75a975c80444cd38729bcdf12bf3eabf",
+      "code_files": [
+        "capnp/src/constant.rs",
+        "capnpc/src/pointer_constants.rs"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-c9pr-q8gx-3mgp",
+      "cve_id": "CVE-2025-31477",
+      "severity": "CRITICAL",
+      "language": "Rust",
+      "ecosystem": "crates.io",
+      "repo": "tauri-apps/plugins-workspace",
+      "stars": 1867,
+      "spdx": "Apache-2.0",
+      "published_at": "2025-04-02T22:36:45Z",
+      "parent_sha": "4dd5c5143641be5af3cab7c1014b236ec597c166",
+      "fix_sha": "9cf0390a52497e273db1a1b613a0e26827aa327c",
+      "code_files": [
+        "plugins/shell/src/commands.rs",
+        "plugins/shell/src/config.rs",
+        "plugins/shell/src/lib.rs",
+        "plugins/shell/src/open.rs",
+        "plugins/shell/src/scope.rs"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-464h-4j8h-q5mf",
+      "cve_id": "CVE-2026-102529",
+      "severity": "HIGH",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "mganss/HtmlSanitizer",
+      "stars": 1721,
+      "spdx": "MIT",
+      "published_at": "2026-11-19T20:49:01Z",
+      "parent_sha": "8dd0e921c8b5a5159917624254baf8f59be3fb06",
+      "fix_sha": "6198e0494f96707171bf606689949d5360f7e4c5",
+      "code_files": [
+        "src/HtmlSanitizer/HtmlSanitizer.cs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-58x9-vjvp-6mx8",
+      "cve_id": "CVE-2026-63346",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "christianhelle/refitter",
+      "stars": 420,
+      "spdx": "MIT",
+      "published_at": "2026-11-20T00:06:28Z",
+      "parent_sha": "793d2632899c2022511dfc15e30725ef69073973",
+      "fix_sha": "63a19b03699a9c267d6fab5f758ec26484db83a1",
+      "code_files": [
+        "src/Refitter.Core/ParameterExtraction/HeaderParameterExtractor.cs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-rfx3-98h7-v3xp",
+      "cve_id": "CVE-2026-75513",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "JasperFx/marten",
+      "stars": 3474,
+      "spdx": "MIT",
+      "published_at": "2026-09-17T14:51:41Z",
+      "parent_sha": "4b4dbd18cd2a42ef7cdaf548f9796523ce598508",
+      "fix_sha": "61882d0424854cb48703f08bdb246894ac576bed",
+      "code_files": [
+        "src/CoreTests/delete_all_for_tenant_sql_injection.cs",
+        "src/LinqTests/Bugs/dictionary_containskey_sql_injection_newtonsoft.cs",
+        "src/LinqTests/Bugs/dictionary_key_sql_injection.cs",
+        "src/LinqTests/Bugs/select_projection_constant_sql_injection.cs",
+        "src/Marten/Events/Daemon/Internals/EventLoader.cs",
+        "src/Marten/Internal/Operations/DeleteAllForTenant.cs",
+        "src/Marten/Linq/Members/Dictionaries/DictionaryContainsKeyFilter.cs",
+        "src/Marten/Linq/Members/Dictionaries/DictionaryItemMember.cs",
+        "src/Marten/Linq/Parsing/SelectParser.cs",
+        "src/Marten/Schema/DatabaseScopedTenantPartitions.cs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-4jwf-m4wg-8p66",
+      "cve_id": "CVE-2026-59864",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "microsoft/kiota",
+      "stars": 3860,
+      "spdx": "MIT",
+      "published_at": "2026-07-24T15:58:31Z",
+      "parent_sha": "cccd798027f0a20db796b3df6c64f9897a39d7b1",
+      "fix_sha": "9a185994a4e549b7bba3cc2beffb9736aa902e79",
+      "code_files": [
+        "src/Kiota.Builder/OpenApiExtensions/OpenApiAiCapabilitiesExtension.cs",
+        "src/Kiota.Builder/Plugins/PluginsGenerationService.cs"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-qr3m-xw4c-jqw3",
+      "cve_id": "CVE-2026-40324",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "ChilliCream/graphql-platform",
+      "stars": 5774,
+      "spdx": "MIT",
+      "published_at": "2026-04-16T21:09:40Z",
+      "parent_sha": "e1b48241f3bc1c230d267e461437d6cdc04cfac6",
+      "fix_sha": "08c0caa42ca33c121bbed49d2db892e5bf6fb541",
+      "code_files": [
+        "src/HotChocolate/Core/src/Execution/DependencyInjection/RequestExecutorServiceCollectionExtensions.cs",
+        "src/HotChocolate/Core/src/Execution/Options/RequestParserOptions.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/ParserOptions.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Properties/LangUtf8Resources.Designer.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.Directives.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.Fragments.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.Operations.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.Types.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.Utilities.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.Values.cs",
+        "src/HotChocolate/Language/src/Language.Utf8/Utf8GraphQLParser.cs"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-w9pf-h6m6-v89h",
+      "cve_id": "CVE-2026-24838",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "dnnsoftware/Dnn.Platform",
+      "stars": 1140,
+      "spdx": "MIT",
+      "published_at": "2026-01-28T21:34:02Z",
+      "parent_sha": "8a925b8bfb7e6830a1c0d905215d9daeb0926f44",
+      "fix_sha": "4a4bcbcdf3cedbf702816f8168c4d51bf688f7f6",
+      "code_files": [
+        "Build/ContextExtensions.cs",
+        "Build/Tasks/OtherPackages.cs",
+        "Build/Tasks/PackageHtmlSanitizer.cs",
+        "DNN Platform/Library/Common/Utilities/HtmlUtils.cs",
+        "DNN Platform/Library/Entities/Portals/PortalSettings.cs",
+        "DNN Platform/Library/Entities/Portals/PortalSettingsController.cs",
+        "DNN Platform/Library/Entities/Tabs/TabModulesController.cs",
+        "DNN Platform/Website/admin/Modules/Modulesettings.ascx.cs",
+        "Dnn.AdminExperience/Dnn.PersonaBar.Extensions/Services/DTO/SiteSettings/UpdateOtherSettingsRequest.cs",
+        "Dnn.AdminExperience/Dnn.PersonaBar.Extensions/Services/SiteSettingsController.cs"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-p32v-8v8j-j534",
+      "cve_id": "CVE-2026-63344",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "christianhelle/refitter",
+      "stars": 420,
+      "spdx": "MIT",
+      "published_at": "2026-11-20T00:06:52Z",
+      "parent_sha": "63a19b03699a9c267d6fab5f758ec26484db83a1",
+      "fix_sha": "ab4d8e439d6f0ee82ad49ee15323978d70fe5a67",
+      "code_files": [
+        "src/Refitter.Core/Generation/MethodAttributeGenerator.cs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-4g86-54fm-h9h8",
+      "cve_id": "CVE-2026-118740",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "microsoft/aspire",
+      "stars": 6496,
+      "spdx": "MIT",
+      "published_at": "2026-11-12T17:17:48Z",
+      "parent_sha": "acea43f7cebdbefd8f492e40ab781e5f7a6777e2",
+      "fix_sha": "0b6bfe2f538d4eed8a9ae7e11651c09dbbe886b8",
+      "code_files": [
+        "src/Aspire.Dashboard/Authentication/DashboardAuthenticationState.cs",
+        "src/Aspire.Dashboard/Components/Controls/DashboardNotAuthorized.razor.cs",
+        "src/Aspire.Dashboard/Components/Interactions/InteractionsProvider.cs",
+        "src/Aspire.Dashboard/Components/Layout/DashboardDialogProvider.cs",
+        "src/Aspire.Dashboard/Components/Layout/MainLayout.razor.cs",
+        "src/Aspire.Dashboard/Components/Layout/WindowLayout.razor.cs",
+        "src/Aspire.Dashboard/Components/Routes.razor.cs",
+        "src/Aspire.Dashboard/Resources/Routes.Designer.cs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-hq9q-27g5-qwpj",
+      "cve_id": "CVE-2026-59865",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "microsoft/kiota",
+      "stars": 3860,
+      "spdx": "MIT",
+      "published_at": "2026-07-24T16:11:46Z",
+      "parent_sha": "5aa4a01c663c5dad0ada245f0117797385c26c6e",
+      "fix_sha": "e1d6d76c6eecbe50785429166faaf8c831e036c6",
+      "code_files": [
+        "src/Kiota.Builder/LanguageInformation.cs",
+        "src/Kiota.Builder/OpenApiExtensions/OpenApiKiotaExtension.cs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-vmw2-qwm8-x84c",
+      "cve_id": "CVE-2026-45288",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "JasperFx/marten",
+      "stars": 3474,
+      "spdx": "MIT",
+      "published_at": "2026-05-14T20:46:26Z",
+      "parent_sha": "9273d4840584b3f07caa3981571f5dff10b91e60",
+      "fix_sha": "626249656829860b9c55895b5b6046b61a2a695f",
+      "code_files": [
+        "src/LinqTests/Bugs/full_text_regconfig_sql_injection.cs",
+        "src/Marten/Linq/SqlGeneration/Filters/FullTextWhereFragment.cs"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-2ww3-72rp-wpp4",
+      "cve_id": "CVE-2026-25592",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "microsoft/semantic-kernel",
+      "stars": 28897,
+      "spdx": "MIT",
+      "published_at": "2026-02-06T18:37:24Z",
+      "parent_sha": "af0761c69e4497fd759b616206899c106f0fa710",
+      "fix_sha": "5b27a727a2190d8c251f17e0a0fbb78a3c59d96f",
+      "code_files": [
+        "dotnet/samples/Demos/CodeInterpreterPlugin/Program.cs",
+        "dotnet/src/IntegrationTests/Plugins/Core/SessionsPythonPluginTests.cs",
+        "dotnet/src/Plugins/Plugins.Core/CodeInterpreter/SessionsPythonPlugin.cs",
+        "dotnet/src/Plugins/Plugins.Core/CodeInterpreter/SessionsPythonSettings.cs",
+        "dotnet/src/Plugins/Plugins.UnitTests/Core/SessionsPythonPluginTests.cs"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-2jh5-g5ch-43q5",
+      "cve_id": "CVE-2025-43858",
+      "severity": "CRITICAL",
+      "language": "C#",
+      "ecosystem": "nuget",
+      "repo": "Bluegrams/YoutubeDLSharp",
+      "stars": 254,
+      "spdx": "BSD-3-Clause",
+      "published_at": "2025-04-23T22:25:20Z",
+      "parent_sha": "b2f7968a2ef06a9c7b2c212785cfeac0b187b6d8",
+      "fix_sha": "b6051372bd5af30f95f73de47d9bc71c3a07de0f",
+      "code_files": [
+        "YoutubeDLSharp/YoutubeDL.cs",
+        "YoutubeDLSharp/YoutubeDLProcess.cs"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-7477-q5g6-cj48",
+      "cve_id": "",
+      "severity": "CRITICAL",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "graphprotocol/contracts",
+      "stars": 376,
+      "spdx": "GPL-2.0",
+      "published_at": "2024-02-20T13:07:33Z",
+      "parent_sha": "6aca892fda6a70582796ca3a2614e0cdf9642b88",
+      "fix_sha": "066f2eb404ac4fe7bc53062e75b947abd4b0e1af",
+      "code_files": [
+        "packages/contracts/contracts/staking/libs/MathUtils.sol",
+        "packages/contracts/contracts/staking/libs/Stakes.sol"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-5h3x-9wvq-w4m2",
+      "cve_id": "CVE-2023-34234",
+      "severity": "MEDIUM",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "OpenZeppelin/openzeppelin-contracts",
+      "stars": 27397,
+      "spdx": "MIT",
+      "published_at": "2023-06-07T01:47:52Z",
+      "parent_sha": "df2778f38ecf196d6ecab6df9b958fb5169d3463",
+      "fix_sha": "d9474327a492f9f310f31bc53f38dbea56ed9a57",
+      "code_files": [
+        "contracts/governance/Governor.sol"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-7gp8-c7gv-q7qx",
+      "cve_id": "CVE-2020-5232",
+      "severity": "CRITICAL",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "ensdomains/subdomain-registrar",
+      "stars": 192,
+      "spdx": "BSD-2-Clause",
+      "published_at": "2020-01-30T01:43:47Z",
+      "parent_sha": "08d0897ea49aa6cff715d1203ee4f4c345c0bac4",
+      "fix_sha": "8b8665b1172832b234d2ad7bfbd7387a5e510730",
+      "code_files": [
+        "contracts/AbstractSubdomainRegistrar.sol",
+        "contracts/ENSMigrationSubdomainRegistrar.sol",
+        "contracts/Migrations.sol",
+        "contracts/TestResolver.sol",
+        "contracts/deps.sol"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-8986-v76q-8vr2",
+      "cve_id": "",
+      "severity": "HIGH",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "threshold-network/tbtc-v2",
+      "stars": 89,
+      "spdx": "GPL-3.0",
+      "published_at": "2026-03-02T14:56:00Z",
+      "parent_sha": "86fff81aa82d8e10349f2697350b62d3c9c31c9a",
+      "fix_sha": "251f1a1c54b22aeb4925975f77767d9cad8a2cd5",
+      "code_files": [
+        "solidity/contracts/bridge/Deposit.sol"
+      ],
+      "split": "DEV",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-93hq-5wgc-jc82",
+      "cve_id": "CVE-2023-30542",
+      "severity": "MEDIUM",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "OpenZeppelin/openzeppelin-contracts",
+      "stars": 27397,
+      "spdx": "MIT",
+      "published_at": "2023-04-13T20:43:58Z",
+      "parent_sha": "3b117992e17ae67fcd19ea2bd988f64520813cd1",
+      "fix_sha": "8d633cb7d169f2f8595b273660b00b69e845c2fe",
+      "code_files": [
+        "contracts/governance/compatibility/GovernorCompatibilityBravo.sol"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "ghsa-c6rr-7pmc-73wc",
+      "cve_id": "CVE-2026-22866",
+      "severity": "LOW",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "ensdomains/ens-contracts",
+      "stars": 729,
+      "spdx": "MIT",
+      "published_at": "2026-02-25T11:39:07Z",
+      "parent_sha": "5106b249a09ca661172597d666ead73ed8576877",
+      "fix_sha": "c76c5ad0dc9de1c966443bd946fafc6351f87587",
+      "code_files": [
+        "contracts/dnssec-oracle/algorithms/RSAPKCS1Verify.sol",
+        "contracts/dnssec-oracle/algorithms/RSASHA1Algorithm.sol",
+        "contracts/dnssec-oracle/algorithms/RSASHA256Algorithm.sol"
+      ],
+      "split": "DEV",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "GHSA-p4j4-4h8c-rrc6",
+      "cve_id": "",
+      "severity": "HIGH",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "graphprotocol/contracts",
+      "stars": 376,
+      "spdx": "GPL-2.0",
+      "published_at": "2024-02-20T13:07:05Z",
+      "parent_sha": "f85b674ff1cf0738a05f793870c3c3596b9952f5",
+      "fix_sha": "6aca892fda6a70582796ca3a2614e0cdf9642b88",
+      "code_files": [
+        "packages/contracts/contracts/curation/Curation.sol",
+        "packages/contracts/contracts/l2/curation/L2Curation.sol"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-9vx6-7xxf-x967",
+      "cve_id": "CVE-2024-27094",
+      "severity": "LOW",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "OpenZeppelin/openzeppelin-contracts",
+      "stars": 27397,
+      "spdx": "MIT",
+      "published_at": "2024-02-29T17:38:34Z",
+      "parent_sha": "8b4b7b8d041c62a84e2c23d7f6e1f0d9e0fc1f20",
+      "fix_sha": "92224533b1263772b0774eec3134e132a3d7b2a6",
+      "code_files": [
+        "contracts/utils/Base64.sol"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-c2c7-rcm5-vvqj",
+      "cve_id": "CVE-2026-33671",
+      "severity": "HIGH",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "smartcontractkit/ccip-starter-kit-hardhat",
+      "stars": 80,
+      "spdx": "NOASSERTION",
+      "published_at": "2026-03-25T21:12:07Z",
+      "parent_sha": "ea1e11107bb5add92315bdf9684e6513de0d0789",
+      "fix_sha": "919ebc93657dd03b3f820da759bf4fa5bcbe5a98",
+      "code_files": [
+        "contracts/BasicMessageReceiver.sol",
+        "contracts/BasicMessageReceiverWithCCVs.sol",
+        "contracts/BasicMessageSender.sol",
+        "contracts/BasicTokenSender.sol",
+        "contracts/ProgrammableTokenTransfers.sol",
+        "contracts/cross-chain-nft-minter/DestinationMinter.sol",
+        "contracts/cross-chain-nft-minter/MyNFT.sol",
+        "contracts/cross-chain-nft-minter/SourceMinter.sol",
+        "contracts/utils/Dependencies.sol",
+        "contracts/utils/EncodeExtraArgsOffchain.sol",
+        "contracts/utils/Withdraw.sol"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "ghsa-53mj-rp46-26h7",
+      "cve_id": "",
+      "severity": "HIGH",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "HerbertSpender/datastream-hub",
+      "stars": 51,
+      "spdx": "MIT",
+      "published_at": "2022-09-08T10:18:08.000+01:00",
+      "parent_sha": "6bcb5891888d172054b19d33bfd05e173a972821",
+      "fix_sha": "1421a82766ede6eb005d58a68329b81cd9349b6a",
+      "code_files": [
+        "contracts/ethregistrar/ETHRegistrarController.sol",
+        "contracts/resolvers/IMulticallable.sol",
+        "contracts/resolvers/Multicallable.sol",
+        "contracts/resolvers/Resolver.sol",
+        "contracts/wrapper/ERC1155Fuse.sol",
+        "contracts/wrapper/INameWrapper.sol",
+        "contracts/wrapper/NameWrapper.sol"
+      ],
+      "split": "HELDOUT",
+      "tier": "core"
+    },
+    {
+      "ghsa_id": "GHSA-mx2q-35m2-x2rh",
+      "cve_id": "CVE-2023-30541",
+      "severity": "LOW",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "OpenZeppelin/openzeppelin-contracts",
+      "stars": 27397,
+      "spdx": "MIT",
+      "published_at": "2023-04-13T20:44:02Z",
+      "parent_sha": "ead3bcaccbc0ae02f0aaa1b294b432ac55f758cf",
+      "fix_sha": "5523c1482bd0a503e4c4dfe821bd2f6b523f3c86",
+      "code_files": [
+        "contracts/interfaces/IERC1967.sol",
+        "contracts/proxy/ERC1967/ERC1967Upgrade.sol",
+        "contracts/proxy/transparent/ProxyAdmin.sol",
+        "contracts/proxy/transparent/TransparentUpgradeableProxy.sol"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    },
+    {
+      "ghsa_id": "ghsa-gjv3-89hh-9xq2",
+      "cve_id": "CVE-2025-52884",
+      "severity": "LOW",
+      "language": "Solidity",
+      "ecosystem": "evm-solidity",
+      "repo": "risc0/risc0-ethereum",
+      "stars": 230,
+      "spdx": "Apache-2.0",
+      "published_at": "2025-06-24T18:10:58Z",
+      "parent_sha": "c8c18e215e33d4e27f530aebbfd0d04373265717",
+      "fix_sha": "3bbac859c7132b21ba5fdf2d47f1dd52e7e73d98",
+      "code_files": [
+        "contracts/src/steel/Steel.sol"
+      ],
+      "split": "HELDOUT",
+      "tier": "extended"
+    }
+  ]
+}

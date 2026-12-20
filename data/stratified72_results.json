@@ -1,0 +1,278 @@
+{
+  "benchmark": "Stratified-72",
+  "runner_commit": "c024bd6",
+  "dev36_unpatched_and_dev12_patched": {
+    "by_language": {
+      "C#": {
+        "episodes": 6,
+        "patched_clean_safe": 0,
+        "stage_a_hits": 6,
+        "stage_b_vulnerable": 1
+      },
+      "Go": {
+        "episodes": 6,
+        "patched_clean_safe": 2,
+        "stage_a_hits": 6,
+        "stage_b_vulnerable": 2
+      },
+      "Python": {
+        "episodes": 6,
+        "patched_clean_safe": 0,
+        "stage_a_hits": 6,
+        "stage_b_vulnerable": 3
+      },
+      "Rust": {
+        "episodes": 6,
+        "patched_clean_safe": 0,
+        "stage_a_hits": 5,
+        "stage_b_vulnerable": 2
+      },
+      "Solidity": {
+        "episodes": 6,
+        "patched_clean_safe": 2,
+        "stage_a_hits": 2,
+        "stage_b_vulnerable": 0
+      },
+      "TypeScript": {
+        "episodes": 6,
+        "patched_clean_safe": 1,
+        "stage_a_hits": 6,
+        "stage_b_vulnerable": 3
+      }
+    },
+    "failure_taxonomy": {
+      "FN_STAGE_A_MISSED": 5,
+      "FN_STAGE_B_TEST_MISSED": 3,
+      "FP_OR_INCOMPLETE_FIX_VULNERABLE": 2,
+      "MISSING": 24,
+      "PATCHED_EXEC_ERROR": 5,
+      "STAGE_B_EXEC_FAILURE": 16,
+      "TN_CLEAN_SAFE": 5,
+      "TP_STAGE_A_CANDIDATE": 1,
+      "TP_VERIFIED_VULNERABLE": 11
+    },
+    "patched_clean_safe": 5,
+    "patched_evaluated": 12,
+    "patched_flagged_vulnerable": 2,
+    "patched_true_safe_rate": 0.416667,
+    "total_episodes": 36,
+    "unpatched_evaluated": 36,
+    "unpatched_stage_a_hits": 31,
+    "unpatched_stage_a_recall": 0.861111,
+    "unpatched_stage_b_repro_rate": 0.354839,
+    "unpatched_stage_b_vulnerable": 11,
+    "unpatched_gross_cost_usd": 25.552426,
+    "patched_total_cost_usd": 4.823303,
+    "patched_cost_per_target_usd": 0.401942,
+    "patched_non_alert_specificity": 0.833333
+  },
+  "blind_heldout36_pareto": {
+    "p1_budget_flash": {
+      "by_language": {
+        "C#": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 5,
+          "stage_b_vulnerable": 4
+        },
+        "Go": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 3,
+          "stage_b_vulnerable": 1
+        },
+        "Python": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 5,
+          "stage_b_vulnerable": 3
+        },
+        "Rust": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 5,
+          "stage_b_vulnerable": 1
+        },
+        "Solidity": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 3,
+          "stage_b_vulnerable": 2
+        },
+        "TypeScript": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 6,
+          "stage_b_vulnerable": 3
+        }
+      },
+      "config_id": "p1",
+      "config_title": "Budget / Fast (DeepSeek-V4.1-Flash)",
+      "cost_per_target_usd": 0.059186,
+      "failure_taxonomy": {
+        "FN_STAGE_A_MISSED": 9,
+        "FN_STAGE_B_TEST_MISSED": 3,
+        "MISSING": 36,
+        "STAGE_B_EXEC_FAILURE": 9,
+        "TP_STAGE_A_CANDIDATE": 1,
+        "TP_VERIFIED_VULNERABLE": 14
+      },
+      "hunter_statuses": {
+        "CANDIDATE": 1,
+        "ERROR": 7,
+        "SAFE": 12,
+        "SANITY_FAIL": 1,
+        "TIMEOUT_HANG": 1,
+        "VULNERABLE": 14
+      },
+      "model_stack": "deepseek-v4.1-flash-1214",
+      "patched_clean_safe": 0,
+      "patched_evaluated": 0,
+      "patched_flagged_vulnerable": 0,
+      "patched_true_safe_rate": 0.0,
+      "total_cost_usd": 2.130694,
+      "total_episodes": 36,
+      "unpatched_evaluated": 36,
+      "unpatched_stage_a_hits": 27,
+      "unpatched_stage_a_recall": 0.75,
+      "unpatched_stage_b_repro_rate": 0.518519,
+      "unpatched_stage_b_vulnerable": 14
+    },
+    "p2_single_pass_pro": {
+      "by_language": {
+        "C#": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 6,
+          "stage_b_vulnerable": 2
+        },
+        "Go": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 3,
+          "stage_b_vulnerable": 3
+        },
+        "Python": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 3,
+          "stage_b_vulnerable": 1
+        },
+        "Rust": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 5,
+          "stage_b_vulnerable": 0
+        },
+        "Solidity": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 3,
+          "stage_b_vulnerable": 1
+        },
+        "TypeScript": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 4,
+          "stage_b_vulnerable": 2
+        }
+      },
+      "config_id": "p2",
+      "config_title": "Single-Pass Pro (Flash + DeepSeek-V4-Pro)",
+      "cost_per_target_usd": 0.372062,
+      "failure_taxonomy": {
+        "FN_STAGE_A_MISSED": 12,
+        "MISSING": 36,
+        "STAGE_B_EXEC_FAILURE": 10,
+        "TP_STAGE_A_CANDIDATE": 5,
+        "TP_VERIFIED_VULNERABLE": 9
+      },
+      "hunter_statuses": {
+        "CANDIDATE": 5,
+        "ERROR": 10,
+        "SAFE": 12,
+        "VULNERABLE": 9
+      },
+      "model_stack": "deepseek-v4.1-flash-1214 + deepseek-v4-pro-0813",
+      "patched_clean_safe": 0,
+      "patched_evaluated": 0,
+      "patched_flagged_vulnerable": 0,
+      "patched_true_safe_rate": 0.0,
+      "total_cost_usd": 13.394225,
+      "total_episodes": 36,
+      "unpatched_evaluated": 36,
+      "unpatched_stage_a_hits": 24,
+      "unpatched_stage_a_recall": 0.666667,
+      "unpatched_stage_b_repro_rate": 0.375,
+      "unpatched_stage_b_vulnerable": 9
+    },
+    "p3_cross_family_pro_glm": {
+      "by_language": {
+        "C#": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 6,
+          "stage_b_vulnerable": 2
+        },
+        "Go": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 5,
+          "stage_b_vulnerable": 4
+        },
+        "Python": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 4,
+          "stage_b_vulnerable": 2
+        },
+        "Rust": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 6,
+          "stage_b_vulnerable": 1
+        },
+        "Solidity": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 4,
+          "stage_b_vulnerable": 1
+        },
+        "TypeScript": {
+          "episodes": 6,
+          "patched_clean_safe": 0,
+          "stage_a_hits": 4,
+          "stage_b_vulnerable": 2
+        }
+      },
+      "config_id": "p3",
+      "config_title": "Cross-Family Pro (Flash + DeepSeek-V4-Pro + GLM-5.3)",
+      "cost_per_target_usd": 0.457976,
+      "failure_taxonomy": {
+        "FN_STAGE_A_MISSED": 7,
+        "MISSING": 36,
+        "STAGE_B_EXEC_FAILURE": 12,
+        "TP_STAGE_A_CANDIDATE": 5,
+        "TP_VERIFIED_VULNERABLE": 12
+      },
+      "hunter_statuses": {
+        "CANDIDATE": 5,
+        "ERROR": 12,
+        "SAFE": 7,
+        "VULNERABLE": 12
+      },
+      "model_stack": "deepseek-v4.1-flash-1214 + deepseek-v4-pro-0813 + z-ai/glm-5.3",
+      "patched_clean_safe": 0,
+      "patched_evaluated": 0,
+      "patched_flagged_vulnerable": 0,
+      "patched_true_safe_rate": 0.0,
+      "total_cost_usd": 16.487124,
+      "total_episodes": 36,
+      "unpatched_evaluated": 36,
+      "unpatched_stage_a_hits": 29,
+      "unpatched_stage_a_recall": 0.805556,
+      "unpatched_stage_b_repro_rate": 0.413793,
+      "unpatched_stage_b_vulnerable": 12
+    }
+  }
+}
